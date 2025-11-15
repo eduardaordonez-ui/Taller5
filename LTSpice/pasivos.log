@@ -1,0 +1,17 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\USER\Downloads\Teoría de Control Moderno\Talleres\Taller5\LTSpice\pasivos.net
+Start Time: Sat Nov 15 09:18:56 2025
+Options: reltol=0.005
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.005
+Per .tran options, skipping operating point for transient analysis.
+Total elapsed time: 14.404 seconds.
+
+Files loaded:
+C:\Users\USER\Downloads\Teoría de Control Moderno\Talleres\Taller5\LTSpice\pasivos.net
+C:\Users\USER\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+

@@ -1,0 +1,21 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\USER\Downloads\Teoría de Control Moderno\Talleres\Taller5\LTSpice\transferencia.net
+Start Time: Sat Nov 15 09:29:48 2025
+Options: reltol=0.005
+C:\Users\USER\Downloads\Teoría de Control Moderno\Talleres\Taller5\LTSpice\transferencia.net(24): Note: The caret character means exponentiation in this context. If you wish to silence this warning, use the "**" operator instead or add ".OPTIONS NO_CARET_WARNING" to your netlist.
+E1 out 0 N006 0 Laplace = 4.5455e4/(s^2 +50s+4.5455e4)
+                                     ^
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.005
+Laplace(E1): Window=41.5015 Nfft=2048
+Per .tran options, skipping operating point for transient analysis.
+Total elapsed time: 74.083 seconds.
+
+Files loaded:
+C:\Users\USER\Downloads\Teoría de Control Moderno\Talleres\Taller5\LTSpice\transferencia.net
+C:\Users\USER\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
